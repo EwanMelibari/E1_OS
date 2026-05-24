@@ -10,11 +10,11 @@ The system is designed sequentially, layering abstractions directly over the har
 
 ```text
 +-----------------------------------------------------------+
-|                      User Interface (CLI)                 |
+|                     User Interface (CLI)                  |
 +-----------------------------------------------------------+
-|                     File System Manager                   |
+|                    File System Manager                    |
 +-----------------------------------------------------------+
-|                    Input / Output Manager                 |
+|                   Input / Output Manager                  |
 +-----------------------------------------------------------+
 |             Memory Manager  |  Process Scheduler          |
 +-----------------------------------------------------------+
