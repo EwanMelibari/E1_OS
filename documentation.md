@@ -1,18 +1,18 @@
 # E1_OS — Requirements Specification
 
-> **Status:** Draft v0.0.2
+> **Status:** Draft v0.0.3
 >
-> **Document Principle:** This specification defines what E1_OS must achieve and the quality constraints it must satisfy, not how its components are implemented.
+> **Document Principle:** This specification defines what E1_OS must achieve and the quality constraints it must satisfy. Technology choices are recorded as project constraints, not implementation designs.
 
 ## 1. What is E1_OS?
 
-E1_OS is a minimalistic, lightweight, monolithic operating system developed from scratch using Rust.
+E1_OS is a minimalistic, monolithic operating system developed from scratch using Rust.
 
-Designed without a graphical user interface (GUI), E1_OS provides a command-line-based environment focused on fundamental operating system capabilities.
+Designed without a graphical user interface (GUI), E1_OS provides a command-line environment focused on fundamental operating system capabilities.
 
-Its core scope includes bare-metal hardware management, memory management, multitasking and process scheduling, file system operations, and a custom bootloader.
+Its scope includes kernel development, bare-metal hardware management, memory management, multitasking, process scheduling, file system operations, and command-line interaction.
 
-The project aims to provide a functional and extensible operating system while serving as a practical exploration of operating system architecture and low-level systems engineering.
+The project aims to provide a functional operating system while serving as a practical exploration of operating system architecture and low-level systems engineering.
 
 ## 2. Project Scope
 
@@ -20,18 +20,47 @@ The project aims to provide a functional and extensible operating system while s
 
 The primary focus of E1_OS is the development of its **kernel**, which serves as the core component of the operating system.
 
-Development efforts will prioritize fundamental kernel responsibilities, including memory management, interrupt handling, process scheduling, multitasking, hardware interaction, and kernel-level system services.
+Development efforts will prioritize memory management, interrupt handling, process scheduling, multitasking, hardware interaction, and kernel-level system services.
 
-### 2.2 Bootloader Strategy
+### 2.2 In-Scope Components
 
-E1_OS will initially rely on an existing bootloader to load and initialize the kernel, allowing development efforts to focus primarily on kernel architecture and functionality.
+| Component | Scope |
+|---|---|
+| Kernel | Primary development focus |
+| Memory Management | Included |
+| Interrupt Handling | Included |
+| Process Scheduling | Included |
+| Multitasking | Included |
+| Hardware Interaction | Included |
+| File System | Included |
+| CLI | Included |
+| User Space | Included |
 
-The specific bootloader has not yet been selected and will be determined during the architecture and technology selection phase.
+### 2.3 Out-of-Scope Components
 
-Developing a custom bootloader is considered a potential future extension rather than a primary project requirement.
+| Component | Decision |
+|---|---|
+| Custom Bootloader | Deferred |
+| Graphical User Interface | Excluded |
+| SMP / Multi-core Support | Deferred |
+| Networking Stack | Deferred |
+| USB Support | Deferred |
 
-### 2.3 Project Boundaries
+### 2.4 Project Boundaries
 
-The project aims to develop a functional educational operating system, with emphasis on understanding and implementing fundamental operating system concepts.
+- User interaction is limited to a command-line interface (CLI). No graphical user interface (GUI) is included.
+- Components marked as *Deferred* or *Excluded* in Section 2.3 are not required within the current project scope.
 
-The initial scope prioritizes kernel development and its interaction with hardware, while additional components and capabilities will be introduced incrementally as the project evolves.
+## 3. Development Methodology
+
+E1_OS follows an **Incremental Development** approach, supported by **Test-Driven Development (TDD)** wherever applicable.
+
+- **Incremental Development:** The system is developed through small, verifiable increments. Each increment builds upon previously established functionality, maintaining a working and bootable system whenever technically feasible.
+- **Test-Driven Development:** Tests are written before implementation whenever practical. Development follows the Red → Green → Refactor cycle.
+- **Testing Strategy:** Testing includes unit testing, integration testing, and emulator-based testing. Hardware-dependent functionality is validated in its relevant execution environment.
+
+The development process prioritizes correctness, incremental verification, and maintainability.
+
+## 4. Functional Requirements
+
+## 5. Non-Functional Requirements
