@@ -1,6 +1,6 @@
 # E1_OS — Requirements Specification
 
-> **Status:** Draft v0.0.1
+> **Status:** Draft v0.0.2
 >
 > **Document Principle:** This specification defines what E1_OS must achieve and the quality constraints it must satisfy, not how its components are implemented.
 
