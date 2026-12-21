@@ -63,4 +63,11 @@ The development process prioritizes correctness, incremental verification, and m
 
 ## 4. Functional Requirements
 
+ | ID | Functional Requirement |
+ |---|---|
+ 
+
 ## 5. Non-Functional Requirements
+
+| ID | Non-Functional Requirement |
+|---|---|
