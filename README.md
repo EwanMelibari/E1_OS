@@ -16,35 +16,17 @@ The system is designed sequentially, layering abstractions directly over the har
 +-----------------------------------------------------------+
 |                   Input / Output Manager                  |
 +-----------------------------------------------------------+
-|             Memory Manager  |  Process Scheduler          |
+|                       Memory Manager                      |
++-----------------------------------------------------------+
+|                      Process Scheduler                    |
 +-----------------------------------------------------------+
 |                          Kernel                           |
 +-----------------------------------------------------------+
 |                         Hardware                          |
 +-----------------------------------------------------------+
 ```
-## 🛠️ The Core Layers
-
-### 1. The Kernel (The Foundation)
-WILL FILL THIS WHILE LEARNING
-
-### 2. Memory Manager (Resource Allocation)
-WILL FILL THIS WHILE LEARNING
-
-### 3. Process Scheduler (Application Support & Multitasking)
-WILL FILL THIS WHILE LEARNING
-
-### 4. Input/Output Manager (Hardware Coordination)
-WILL FILL THIS WHILE LEARNING
-
-### 5. File System Manager (Data & File Management)
-WILL FILL THIS WHILE LEARNING
-
-### 6. User Interface (The Command Line Interface)
-WILL FILL THIS WHILE LEARNING
-
 ---
 
 ## 📋 Prerequisites & Toolchain
 
-WILL FILL THIS WHILE LEARNING
+Will Be determined
