@@ -1,6 +1,6 @@
 # E1_OS — Requirements Specification
 
-> **Status:** Draft v0.0.3
+> **Status:** Draft v0.0.4
 >
 > **Document Principle:** This specification defines what E1_OS must achieve and the quality constraints it must satisfy. Technology choices are recorded as project constraints, not implementation designs.
 
@@ -65,9 +65,11 @@ The development process prioritizes correctness, incremental verification, and m
 
  | ID | Functional Requirement |
  |---|---|
+ | FR-01 | The kernel shall validate the boot information required for safe system initialization. |
  
 
 ## 5. Non-Functional Requirements
 
 | ID | Non-Functional Requirement |
 |---|---|
+| NFR-01 | The kernel shall reclaim process-owned memory resources after process termination. |
